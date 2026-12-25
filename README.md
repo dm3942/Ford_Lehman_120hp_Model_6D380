@@ -1,20 +1,23 @@
 # Ford_Lehman_120hp_Model_6D380
 
-The Ford Lehman 120 (model 6D380) is a 6.2-litre (380 cubic inch), inline 6-cylinder, naturally aspirated marine diesel engine built on a marinized Ford 2715E industrial block.
+The Ford Lehman 120 (model 6D380) is a 6.2-litre (380 cubic inch), inline 6-cylinder, naturally aspirated marine diesel engine built on a marinized Ford 2715E industrial block. It is shown here with a Borg-Warner Velvet Drive 71C gearbox.
 
-This repository holds an interactive 3D simulator of the engine that runs in a web browser. You can run it, look inside while it turns, take it apart, and click any part to find it in the operator's manual.
+This repository holds an interactive 3D simulator of the engine that runs in a web browser. You can run it, look inside while it turns, take it apart, and click any part to find it in the engine or gearbox manual.
 
 ![The simulator running with see-through casings, showing the pistons, crankshaft, valves and gears](images/simulator-running.jpg)
 
 ## What the simulator does
 
 - **Runs the engine.** The crankshaft, pistons, connecting rods, camshaft, valves, gears, pulleys and pumps all move together. Set the throttle from 600 to 2500 rpm, shown in slow motion, or turn the engine by hand.
-- **Shows the four strokes.** A strip shows whether each cylinder is on intake, compression, power or exhaust, in the engine's firing order. Combustion, fuel, air and exhaust can each be switched on or off.
+- **Shows the four strokes.** A strip shows whether each cylinder is on intake, compression, power or exhaust, in the engine's firing order. Combustion, fuel, air, exhaust and gearbox oil can each be switched on or off.
+- **Shifts gear.** Put the gearbox in ahead, neutral or astern. The clutch that is on lights up green, and the propeller coupling turns with the engine, stands still or turns backward.
 - **Opens up.** Make the casings see-through, cut the engine lengthwise or across, or pull it apart.
-- **Comes apart in sections.** Remove or put back any of 50 sections, such as the cylinder head, sump or timing gear case, or show one on its own.
-- **Identifies parts.** Click a part for its name, key, part number and manual page. You can also search all 799 entries in the manual's parts lists.
+- **Comes apart in sections.** Remove or put back any of 61 sections, such as the cylinder head, sump or gearbox case, or show one on its own.
+- **Identifies parts.** Click a part for its name, key, part number and manual page. You can also search all 937 entries from the parts lists, 138 of them for the gearbox.
 
 ![The simulator with the engine pulled apart](images/simulator-apart.jpg)
+
+![The gearbox cut open, showing the clutches, planet gears and output coupling](images/simulator-gearbox.jpg)
 
 ## Run it
 
@@ -44,6 +47,18 @@ To put it online for free, turn on GitHub Pages for this repository: **Settings 
 
 Figures are from the specifications page of the operator's manual.
 
+## The gearbox
+
+| | |
+|---|---|
+| Model | Velvet Drive 71C, direct drive, 10-17-000-004 |
+| Ratios | 1 to 1 ahead and astern |
+| How it works | A planetary gear set with two oil-pressure clutches |
+| Diesel rating | 182 hp at 3200 rpm |
+| Dry weight | 95 lb |
+
+It bolts to the flywheel housing through the transmission adaption on page B20 of the engine manual, which also holds the drive damper and oil cooler. Figures are from the Velvet Drive 71C and 72C manual.
+
 ## Photos
 
 These photos of real engines were used as a reference for the model.
@@ -70,9 +85,10 @@ These photos of real engines were used as a reference for the model.
 
 ## Limits
 
+- The gearbox was scaled from the section drawing in its manual. Its gear tooth counts, coupling bolt circle and some inside walls are estimates. The model comes out about 23 lb heavier than the manual's 95 lb, because the drawing doesn't show every hollow in the castings.
 - The model was drawn from the manual and photos, not measured from an engine. Rod length, valve timing and hidden inner sizes are estimates, so don't make parts from it.
-- Flames, fuel, air and exhaust are illustrations timed to the crankshaft, not a calculation of the real flow.
+- Flames, fuel, air, exhaust and gearbox oil are illustrations, not a calculation of the real flow.
 - How the rear lifting ring is fixed isn't confirmed. Don't use the model to plan a lift.
-- Part numbers were copied from a scanned manual. Check them with your supplier before you order.
+- Part numbers were copied from scanned manuals. Check them with your supplier before you order.
 
-This is an independent project, not connected with Ford or Lehman.
+This is an independent project, not connected with Ford, Lehman or Borg-Warner.

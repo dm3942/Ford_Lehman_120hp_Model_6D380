@@ -850,6 +850,150 @@ Z|ALL|1|M|--|Stud` },
 21|ALL|6|L|0E409|Bolt, 7/16-14 x 3 1/2" (for Warner)
 21|ALL|6|L|0E405|Bolt, 7/16-14 x 1 3/4" (for Paragon)` },
 
+{ id: 'gb', page: '30–32', manual: 1, title: 'Velvet Drive 71C gearbox', fit: 'std', rows: `
+*assembly|ALL|1|W|10-17-000-004|Transmission assembly, Velvet Drive model 71C, direct drive|The model marked in the manual's model chart, printed page 35 (PDF page 43).
+1|ALL|1|W|4775L|Output shaft nut
+2|ALL|1|W|4547BA|Coupling
+2A|72C|1|W|4547AY|Coupling
+3|ALL|1|W|71-7|Bearing retainer
+3A|72C|1|W|72-7|Bearing retainer
+4|ALL|6|W|0000179859|Hex head bolt, 7/16-14 x 1 1/4
+4A|72C|6|W|10-00-183-043|Hex head bolt, 7/16-14 x 1 1/4
+5|ALL|6|W|0000103322|Lockwasher, 7/16
+6|ALL|1|W|71C-110|Oil seal, output
+7|ALL|1|W|B111AG|Bearing, output (1 package)
+7A|ALL|1|W|B308AGS|Bearing, output, model 10-17
+7B|72C|1|W|B309AGS|Bearing
+8|ALL|1|W|71-147|Bearing retainer gasket
+8A|72C|1|W|72-147|Bearing retainer gasket
+9|RED|1|W||Adapter
+9A|RED|1|W||Adapter
+9B|RED|1|W||Adapter
+10|RED|6|W||Lock bolt, 7/16-14 x 7/8
+11|72C|6|W||Lockwasher, 7/16
+11A|RED|6|W||Lockwasher, 7/16
+12|RED|2|W||Hex head bolt, 7/16-14 x 1 3/4
+13|RED|2|W||Lockwasher, 7/16
+14|RED|1|W||Adapter gasket
+15|RED|1|W||Bearing
+16|RED|1|W||Retaining ring
+17|ALL|1|W|10-17-559-001|Dipstick
+17A|RED|1|W|10-13-559-001|Dipstick, for models -015 and -016
+18|ALL|1|W|10-04-034-002|Dipstick tube
+19|ALL|1|W|71-79B|Shift lever
+20|ALL|1|W|9418892|Hex nut, 5/16-24, shift lever
+21|ALL|1|W|0000108579|Lockwasher, 5/16, shift lever
+22|ALL|1|W|0000103340|Flat washer, 5/16, shift lever
+23|ALL|1|W|0000453632|Steel ball, 5/16, shift detent
+24|ALL|1|W|71-42|Poppet spring, shift detent
+25|ALL|1|W|10-00-640-004|Neutral switch assembly
+26|ALL|1|W||Neutral switch|Not serviced separately. Buy the next higher assembly, key 25.
+27|ALL|1|W|10-00-141-046|O-ring, neutral switch
+28|ALL|1|W|10-16-039-001|Valve cover
+29|ALL|3|W|0000179796|Hex head bolt, 1/4-20 x 1/2, valve cover
+30|ALL|3|W|0000103319|Lockwasher, 1/4, valve cover
+31|ALL|1|W|10-16-039-001|Switch cam|The manual gives two part numbers for the cam: 10-16-039-001 on page 30, the same as the valve cover, and 10-16-099-001 in the neutral switch kit on page 33. Check before ordering.
+32|ALL|1|W|71-14|Valve cover gasket
+33|ALL|1|W|71-A244A|Control valve assembly
+34|ALL|1|W|4821|Snap ring, control valve
+35|ALL|1|W|71-246|Spring retainer, control valve
+36|ALL|1|W|71-242|Valve spring, control valve
+37|ALL|1|W|71-243|Regulator valve
+38|ALL|1|W|4804H|O-ring, control valve
+39|ALL|1|W|71-244A|Control valve
+40|ALL|1|W|71C-A60|Pump assembly
+41|ALL|4|W|10-00-183-021|Hex head bolt, 5/16-18 x 1 3/8, pump
+42|ALL|1|W|10-00-044-014|Oil seal, input
+43|ALL|1|W|3-61|Pump gasket
+44|ALL|1|W|4873|Woodruff key, pump gear
+45|ALL|1|W|71C-A8|Forward and reverse adapter assembly
+46|ALL|4|W|4911|Capscrew, 3/8-16 x 1 1/4
+47|ALL|1|W||Forward and reverse adapter|Not serviced separately. Buy the next higher assembly, key 45.
+48|ALL|1|W|4840D|Needle bearing
+49|ALL|1|W|71-144B|Gasket, adapter to case
+50|ALL|1|W|0000444858|Pipe plug, 1/4, reverse clutch pressure tap
+51|ALL|1|W|71-35|Reverse clutch piston
+52|ALL|1|W|4805A|Clutch sealing ring, reverse piston
+53|ALL|1|W|4804G|O-ring, reverse piston
+54|ALL|1|W|71-71|Reverse clutch pressure plate
+55|ALL|0-2|W|72-176|Steel clutch plate, reverse
+56|ALL|1-3|W|72-A66B|Friction clutch plate, reverse
+57|ALL|11|W|71-97|Pressure plate spring
+58|ALL|3|W|71-87A|Dowel pin, .312 dia. x .438 long
+58A|ALL|3|W|R6-177|Dowel pin, .312 dia. x .621 long
+58B|ALL|3|W|4622E|Dowel pin, .312 dia. x .875 long
+59|ALL|1|W|71-15B|Thrustwasher
+59A|ALL|1|W|10-16-193-001|Thrustwasher
+60|ALL|1|W|4822|Snap ring, clutch cylinder to ring gear
+61|ALL|1|W|R6A-7 1/2|Snap ring, bearing in clutch cylinder
+61A|72C|1|W|4766B|Snap ring
+62|ALL|1|W|4734|Snap ring, bearing on input shaft|The parts list gives one. The snap ring kit on page 34 gives two.
+62A|72C|1|W|4559A|Snap ring
+63|ALL|1|W|B107A|Bearing, input shaft
+63A|72C|1|W|B108A|Bearing
+64|ALL|1|W|71-70|Forward clutch cylinder
+64A|72C|1|W|72-70|Forward clutch cylinder
+65|ALL|1|W|10-16-124-001|Forward clutch piston
+65A|ALL|1|W|71-45|Forward clutch piston
+66|ALL|1|W|5M-122|O-ring, forward piston
+67|ALL|1|W|5L-36|Piston sealing ring, forward
+68|ALL|1|W|5C-33|Clutch spring bearing ring
+69|ALL|1|W|3-37|Clutch belleville spring
+70|ALL|1|W|4755|Snap ring, clutch pack
+71|ALL|1|W|5C-175A|Clutch pressure plate, front
+72|ALL|4|W|3-176|Steel clutch plate, forward
+72A|72C|6|W|3-176|Steel clutch plate
+73|ALL|5|W|5C-A66A|Friction clutch plate, forward
+73A|72C|7|W|5C-A66A|Friction clutch plate
+74|ALL|1|W|5L-67|Clutch pressure plate, rear
+75|ALL|1|W|10-00-139-048|Snap ring, .033-.037 thick (yellow)
+75A|ALL|1|W|10-00-139-049|Snap ring, .050-.054 thick (pink)
+75B|72C|1-2|W|4768|Snap ring, .050-.054 thick (green)
+75C|72C|1|W|4768A|Snap ring, .074-.078 thick (orange)
+75D|72C|1|W|4768B|Snap ring, .096-.100 thick (white)
+75E|72C|1|W|10-00-139-018|Snap ring, .062-.066 thick (purple)
+76|ALL|1|W|71-6|Ring gear
+76A|72C|1|W|72-6|Ring gear
+77|ALL|1|W|71-17|Thrustwasher, input shaft
+78|ALL|2|W|4806J|Sealing ring, input shaft
+79|ALL|1|W|4495|Snap ring, clutch hub
+80|ALL|1|W|71-40|Forward clutch hub
+80A|72C|1|W|10-16-179-001|Forward clutch hub
+81|ALL|1|W|0000218211|Woodruff key, clutch hub
+81A|72C|1|W|0000124553|Woodruff key
+82|ALL|1|W|71C-3A16|Drive gear assembly (input shaft and sun gear)
+82A|72C|1|W|72C-2A16|Drive gear assembly
+83|ALL|4|W|4806B|Sealing ring, output shaft
+84|ALL|2|W|A4867DD|Bushing (kit)
+85|ALL|1|W|10-17-659-012|Pinion carrier assembly, new style with sealing rings|The parts list prints 10-17-659-*** and sends you to the model chart, where these numbers are marked.
+85|ALL|1|W|71-1A2|Pinion carrier assembly, old style without sealing rings
+85A|72C|1|W|10-18-659-***|Pinion carrier assembly
+86|RED|1|W|71-159|Thrustwasher, for a case with bushings
+86A|RED|1|W|10-17-193-001|Thrustwasher, for a case without bushings
+87|ALL|1|W|71-140|Oil baffle
+87A|ALL|1|W|71B-140|Oil baffle
+88|ALL|2|W|10-00-191-002|Plug, 3/8-18
+89|ALL|1|W|4885B|Dryseal bushing, 3/4-14, cooler return
+90|ALL|1|W|5L-222|Spring, oil inlet shield
+91|ALL|1|W|35-143|Flat washer, oil inlet shield
+92|ALL|1|W|72C-98|Oil inlet shield
+93|ALL|1|W|71C-84|Oil return tube
+94|ALL|1|W|71C-A98|Oil strainer assembly
+95|ALL|1|W|A4740G|Breather
+96|ALL|1|W|0000444866|Pipe plug, 3/8-18, main line pressure tap
+97|ALL|1|W|0000444687|Pipe plug, 1/8-27, reverse clutch pressure tap
+98|ALL|1|W|10-17-065-006|Case assembly, new style without bushings|The parts list prints 10-17-565-*** and sends you to the model chart, where these numbers are marked.
+98|ALL|1|W|71C-1|Case assembly, old style with bushings
+98A|72C|1|W|10-18-565-***|Case` },
+
+{ id: 'gbkit', page: '32–34', manual: 1, title: 'Velvet Drive 71C service kits', fit: 'std', rows: `
+*kit-forward|ALL|1|W|A4867AE|Forward clutch pack kit
+*kit-forward-72|72C|1|W|A4867AB|Forward clutch pack kit
+*kit-seals|ALL|1|W|A4867HA|Oil seal and sealing ring kit
+*kit-gaskets|ALL|1|W|10-17-410-002|Service gasket kit
+*kit-switch|ALL|1|W|10-04-420-052|Neutral switch kit
+*kit-snap|ALL|1|W|10-95-410-002|Snap ring service kit` },
+
 { id: 'aper', page: 'B21', title: 'Aperture cover', fit: 'std', rows: `
 1|ALL|1|L|D231|Aperture cover assembly
 2|ALL|1|L|1A239|Cover (463)
@@ -1114,6 +1258,44 @@ Z|ALL|1|M|--|Stud` },
 
 // What a part does, plus torque and service notes from pages 9, 26-30 of the manual.  t = tightening torque in ft-lb.
 const INFO = {
+  'gb:*assembly': { d: 'A planetary gear set with two oil-pressure clutches, one ahead and one astern. The input and output shafts are in line. Both gears run at 1 to 1, so the coupling turns at engine speed. Rated to 182 hp at 3200 rpm on a diesel. The manual gives a dry weight of 95 lb.' },
+  'gb:1': { t: '160 to 260' },
+  'gb:17': { d: 'Check the oil with the box warm and in neutral, right after stopping the engine. The manual warns never to pull the dipstick with the engine running, because hot oil can burn you.' },
+  'gb:18': { t: '10 to 40' },
+  'gb:19': { d: 'Toward the engine is ahead, upright is neutral, away from the engine is astern. The manual warns to check that ahead at the helm is also ahead at this lever.' },
+  'gb:2': { d: 'Bolts to the propeller shaft coupling. The bolt circle is an estimate. The manual does not give it.' },
+  'gb:20': { t: '8 to 11' },
+  'gb:23': { d: 'Snaps into one of three holes in the shift lever: ahead, neutral or astern.' },
+  'gb:25': { t: '20 to 30' },
+  'gb:26': { d: 'Meant to let the engine start only in neutral.', t: '20 to 30' },
+  'gb:29': { t: '8 to 11' },
+  'gb:37': { d: 'Holds the oil pressure near 200 psi and passes the rest to the oil cooler.' },
+  'gb:39': { d: 'Turned by the shift lever. It sends oil to one clutch and drains the other.' },
+  'gb:4': { t: '42 to 50' },
+  'gb:40': { d: 'A crescent pump, driven at engine speed by the input shaft. It works the clutches, oils the gears and feeds the cooler. The arrow on the body shows which way it is set up to turn.' },
+  'gb:41': { t: '17 to 22' },
+  'gb:46': { t: '27 to 37' },
+  'gb:51': { d: 'Oil behind it squeezes the reverse plates and stops the ring gear.' },
+  'gb:55': { d: 'The manual allows none, one or two. One is drawn.' },
+  'gb:56': { d: 'The manual allows one to three. Two are drawn. They turn with the ring gear, and gripping them holds it still.' },
+  'gb:58': { d: 'Three lengths are listed, to suit the number of reverse plates. The .875 in pins are drawn.' },
+  'gb:58A': { d: 'Three lengths are listed, to suit the number of reverse plates. The .875 in pins are drawn.' },
+  'gb:58B': { d: 'Three lengths are listed, to suit the number of reverse plates. These are the ones drawn.' },
+  'gb:69': { d: 'A dished spring that pushes the forward piston back when the oil pressure is let off.' },
+  'gb:7': { d: 'Two bearings are listed for this gearbox, B111AG and B308AGS. The drawn one is the size of a B111.' },
+  'gb:73': { d: 'These turn with the input shaft. When squeezed against the steel plates they lock it to the ring gear, and the whole gear set turns as one.' },
+  'gb:75': { d: 'Comes in different thicknesses, to set the clearance in the forward clutch.' },
+  'gb:75A': { d: 'Comes in different thicknesses, to set the clearance in the forward clutch.' },
+  'gb:76': { d: 'Turns with the engine ahead. Held still astern. The tooth counts are worked out from the 1 to 1 ratio, and are not given in the manual.' },
+  'gb:7A': { d: 'Two bearings are listed for this gearbox, B111AG and B308AGS. The drawn one is the size of a B111.' },
+  'gb:82': { d: 'Splined into the drive damper. The gear cut on it is the sun gear of the planetary set.' },
+  'gb:85': { d: 'Carries three pairs of planet pinions and is one piece with the output shaft. Using pinions in pairs is what makes the shaft turn backward when the ring gear is held.' },
+  'gb:89': { t: '25 to 35' },
+  'gb:92': { d: 'The oil coming back from the cooler enters through here.' },
+  'gb:95': { d: 'Check that the cap moves. If it does not, the manual says to replace the breather.' },
+  'gb:96': { t: '17 to 27' },
+  'gb:97': { t: '7 to 12' },
+  'gb:98': { d: 'The manual shows the case in one section only, so its other inside walls are estimates.' },
   'hose:*lifting-ring': { d: 'Do not plan a lift from this model. Two of the four listed rings are drawn. The rear one is placed from a photo of a restored engine. The fuel filters hide how it is fixed to the head, so its two bolts are assumed.' },
   'block:1': { d: 'The main casting: six 4.22 in bores, water jackets, crankcase and the flywheel housing. This engine has no separate cylinder liners. Bare weight 340 lb.' },
   'block:3': { d: 'Overhaul kits that bundle the gaskets shown on the other plates.' },
@@ -1190,6 +1372,8 @@ const INFO = {
 };
 // Kits, complete assemblies and paper items have no single shape. These point at what they are made of.
 const COVERS = {
+  'gb:*assembly': 'gb', 'gb:25': ['gb:26', 'gb:27'], 'gb:33': ['gb:34', 'gb:35', 'gb:36', 'gb:37', 'gb:38', 'gb:39'], 'gb:45': ['gb:47', 'gb:48'], 'gbkit:*kit-forward': ['gb:71', 'gb:72', 'gb:73', 'gb:74'],
+  'gbkit:*kit-seals': ['gb:6', 'gb:38', 'gb:42', 'gb:43', 'gb:52', 'gb:53', 'gb:66', 'gb:67', 'gb:78', 'gb:83', 'gb:8', 'gb:32', 'gb:49'], 'gbkit:*kit-gaskets': ['gb:8', 'gb:32', 'gb:49'], 'gbkit:*kit-switch': ['gb:26', 'gb:27', 'gb:28', 'gb:29', 'gb:30', 'gb:31', 'gb:32'], 'gbkit:*kit-snap': ['gb:34', 'gb:60', 'gb:61', 'gb:62', 'gb:70', 'gb:75', 'gb:79'],
   'block:3': ['block:4', 'block:8', 'block:11', 'head:28', 'head:32', 'sump:156', 'head:24'],
   'fly:90': null, 'fly:90A': null, 'fly:90B': null, 'fly:90C': null,
   'damper:188': ['damper:189', 'damper:191', 'damper:192', 'damper:193', 'damper:194'],
@@ -1208,10 +1392,13 @@ const COVERS = {
 };
 // Why something in the list has no shape of its own
 const WHY = {
+  'gb:88': 'Shipping plugs. They come out when the cooler hoses go on.', 'gb:93': 'The manual shows it inside the case, but not clearly enough to draw.', 'gb:94': 'The manual shows it inside the case, but not clearly enough to draw.',
   'fly:90': 'Only fitted with the special 200 lb flywheel, so it is not on this engine.', 'fly:90A': 'Only fitted with the special 200 lb flywheel.', 'fly:90B': 'Only fitted with the special 200 lb flywheel.', 'fly:90C': 'Only fitted with the special 200 lb flywheel.',
   'relay:*instructions': 'Printed instructions.', 'ctrl:*instructions': 'Printed instructions.', 'heater:*instructions': 'Printed instructions.', 'hose:*paint': 'Touch-up paint for the outside of the engine.',
 };
 const PDF_FILE = '577970590-FordLehman120OperatorsManual-Parts.pdf';
+const GEAR_PDF_FILE = '71C-10-17_72C-10-18-Velvet-DriveManual.pdf';
+const gearPage = p => { if (p.plate.id === 'gbkit') return { '*kit-forward-72': 32, '*kit-snap': 34 }[p.key] || 33; const n = parseInt(p.key, 10) || 0; return n < 39 ? 30 : n < 76 ? 31 : 32; }; // Printed page; the PDF runs 8 ahead
 const pdfPage = p => (p[0] === 'A' ? 30 : p[0] === 'B' ? 66 : 0) + parseInt(p.replace(/^\D/, ''), 10);
 
 const PARTS = {};               // 'plate:key' -> {id, plate, key, rows[], fits, name}

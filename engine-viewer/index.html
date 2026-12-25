@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lehman 120 parts explorer</title>
-<meta name="claude:search" content="Interactive 3D explorer of the Ford Lehman 120 six-cylinder marine diesel. Click a part for its manual name, key, part numbers, torque and page, or search the whole parts list. Take sections off, cut the engine open, pull it apart, and run it in slow motion with combustion, fuel, air and exhaust. Red engine on a plain ground, like an exploded parts diagram.">
+<meta name="claude:search" content="Interactive 3D explorer of the Ford Lehman 120 six-cylinder marine diesel. Click a part for its manual name, key, part numbers, torque and page, or search the whole parts list. Take sections off, cut the engine open, pull it apart, and run it in slow motion with combustion, fuel, air and exhaust. Shift the Velvet Drive 71C gearbox between ahead, neutral and astern. Red engine on a plain ground, like an exploded parts diagram.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#171514);--ink:light-dark(#1b1716,#f2ece8);--soft:light-dark(#625a57,#b3a9a4);--line:light-dark(#ddd6d3,#3a3431);--field:light-dark(#f3efed,#24201e);--red:light-dark(#b81c1a,#ff6a5e);--solid:#b81c1a;--stage1:light-dark(#e9e5e2,#2b2725);--stage2:light-dark(#c9c2be,#100e0d)}
@@ -65,7 +65,7 @@ summary span{font-weight:400;color:var(--soft);font-size:14px}
 .sec.off .name{color:var(--soft);text-decoration:line-through}
 .sec button{font-size:14px}
 .presets{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
-#phonehint{display:none}
+#gearsay{flex:1 1 200px;max-width:330px}
 @media(max-width:860px){
 body{overflow:auto;display:block;height:auto}html{height:auto}
 main{height:auto;grid-template-rows:62vh auto}
@@ -80,7 +80,7 @@ input[type=range]{width:min(150px,38vw)}
 <body>
 <main>
 <section id="stage" aria-label="3D engine">
-<header><h1>Ford Lehman 120</h1><p>Six-cylinder marine diesel. Click any part to identify it.</p></header>
+<header><h1>Ford Lehman 120</h1><p>Six-cylinder marine diesel with a Velvet Drive 71C gearbox. Click any part to identify it.</p></header>
 <div id="views" role="group" aria-label="View"><button data-v="port">Port</button><button data-v="starboard">Starboard</button><button data-v="front">Front</button><button data-v="back">Back</button><button data-v="top">Top</button></div>
 <div id="strokes" aria-hidden="true"></div>
 <div id="tip"></div><div id="wait">Loading the engine</div>
@@ -89,7 +89,8 @@ input[type=range]{width:min(150px,38vw)}
 <div><button id="go" aria-pressed="false">Start</button><label>Throttle <input id="rpm" type="range" min="600" max="2500" step="50" value="1200"><output id="rpmo">1200 rpm</output></label>
 <label>Shown at <select id="slow"><option value="50">1/50 speed</option><option value="100">1/100 speed</option><option value="250">1/250 speed</option></select></label></div>
 <div><label>Turn by hand <input id="hand" type="range" min="0" max="720" step="1" value="40"><output id="hando">40°</output></label></div>
-<div role="group" aria-label="Show">Show <button data-f="fire" aria-pressed="true">Combustion</button><button data-f="fuel" aria-pressed="true">Fuel</button><button data-f="air" aria-pressed="true">Air</button><button data-f="exhaust" aria-pressed="true">Exhaust</button></div>
+<div role="group" aria-label="Show">Show <button data-f="fire" aria-pressed="true">Combustion</button><button data-f="fuel" aria-pressed="true">Fuel</button><button data-f="air" aria-pressed="true">Air</button><button data-f="exhaust" aria-pressed="true">Exhaust</button><button data-f="oil" aria-pressed="true">Gearbox oil</button></div>
+<div role="group" aria-label="Gear">Gear <button data-g="1" aria-pressed="true">Ahead</button><button data-g="0" aria-pressed="false">Neutral</button><button data-g="-1" aria-pressed="false">Astern</button><span id="gearsay" class="soft" aria-live="polite"></span></div>
 <div role="group" aria-label="Casings">Casings <button data-m="solid">Solid</button><button data-m="ghost">See-through</button><button data-m="cut">Cut lengthwise</button><button data-m="cross">Cut across</button><label id="cutl">Cut at <input id="cut" type="range" min="0" max="1" step=".002" value=".5"></label></div>
 <div><label>Pull apart <input id="ex" type="range" min="0" max="1" step=".01" value="0"></label><button id="reset">Reset</button></div>
 </div>
@@ -97,7 +98,7 @@ input[type=range]{width:min(150px,38vw)}
 <aside>
 <div role="tablist"><button role="tab" id="t-parts" aria-selected="true" aria-controls="p-parts">Manual parts</button><button role="tab" id="t-secs" aria-selected="false" aria-controls="p-secs">Take it apart</button></div>
 <div id="card" aria-live="polite"></div>
-<div class="pane" id="p-parts" role="tabpanel"><div class="find"><input id="q" type="search" placeholder="Name, key or part number" aria-label="Search the parts lists"><label><input id="all" type="checkbox"> Include parts for other engines</label></div><div id="list"></div></div>
+<div class="pane" id="p-parts" role="tabpanel"><div class="find"><input id="q" type="search" placeholder="Name, key or part number" aria-label="Search the parts lists"><label><input id="all" type="checkbox"> Include parts for other models</label></div><div id="list"></div></div>
 <div class="pane" id="p-secs" role="tabpanel" hidden><div class="presets" id="presets"></div><div id="secs"></div></div>
 </aside>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
