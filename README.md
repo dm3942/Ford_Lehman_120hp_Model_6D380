@@ -24,9 +24,9 @@ The page has to come from a web server, so opening `index.html` directly won't w
 python -m http.server 8000
 ```
 
-Then open <http://localhost:8000/engine-viewer/>. You need an internet connection, because the page loads the [three.js](https://threejs.org/) 3D library and its fonts from the web.
+Then open <http://localhost:8000/>. You need an internet connection, because the page loads the [three.js](https://threejs.org/) 3D library and its fonts from the web.
 
-To put it online for free, turn on GitHub Pages for this repository: **Settings > Pages**, then the `main` branch and the root folder.
+To put it online for free, turn on GitHub Pages for this repository: **Settings > Pages**, then the `main` branch and the `/ (root)` folder. The `index.html` there opens the simulator.
 
 ## The engine
 
