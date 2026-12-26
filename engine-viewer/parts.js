@@ -1,6 +1,7 @@
 // Parts lists transcribed from the Lehman "Operators Manual and Parts Identification" (4C61J, June 1986).
 // Row format:  key | engines | qty | maker | part number | description | note
 //   engines: E=242 4cyl  F=363 6cyl  G=254 4cyl  H=380 6cyl (the Lehman 120 / 6D380)  I=363 turbo  ALL=every engine
+//   gearbox lists: DD=direct drive only  RED=other reductions  CUR=current-production 1.91:1  188=1.88:1  72C=model 72C
 //   qty "4/6" is printed that way in the manual: four-cylinder / six-cylinder.
 //   A key starting with * has no key number in the manual (printed as an asterisk or left blank).
 // fit: 'std' fitted to the 120, 'opt' optional kit, 'alt' alternative to a fitted part, 'no' other engines only, 'doc' not hardware
@@ -851,33 +852,34 @@ Z|ALL|1|M|--|Stud` },
 21|ALL|6|L|0E405|Bolt, 7/16-14 x 1 3/4" (for Paragon)` },
 
 { id: 'gb', page: '30–32', manual: 1, title: 'Velvet Drive 71C gearbox', fit: 'std', rows: `
-*assembly|ALL|1|W|10-17-000-004|Transmission assembly, Velvet Drive model 71C, direct drive|The model marked in the manual's model chart, printed page 35 (PDF page 43).
+*assembly|ALL|1|W|10-17-000-007 or -008|Transmission assembly, Velvet Drive model 71C, with 1.91:1 reduction|The scanned manual has 10-17-000-004 marked in the model chart, printed page 35 (PDF page 43). That is the direct-drive model, with no reduction unit. Check the ID tag before you order parts.
+*assembly|DD|1|W|10-17-000-004|Transmission assembly, Velvet Drive model 71C, direct drive
 1|ALL|1|W|4775L|Output shaft nut
 2|ALL|1|W|4547BA|Coupling
 2A|72C|1|W|4547AY|Coupling
-3|ALL|1|W|71-7|Bearing retainer
+3|DD|1|W|71-7|Bearing retainer
 3A|72C|1|W|72-7|Bearing retainer
-4|ALL|6|W|0000179859|Hex head bolt, 7/16-14 x 1 1/4
+4|DD|6|W|0000179859|Hex head bolt, 7/16-14 x 1 1/4
 4A|72C|6|W|10-00-183-043|Hex head bolt, 7/16-14 x 1 1/4
-5|ALL|6|W|0000103322|Lockwasher, 7/16
+5|DD|6|W|0000103322|Lockwasher, 7/16
 6|ALL|1|W|71C-110|Oil seal, output
 7|ALL|1|W|B111AG|Bearing, output (1 package)
 7A|ALL|1|W|B308AGS|Bearing, output, model 10-17
 7B|72C|1|W|B309AGS|Bearing
-8|ALL|1|W|71-147|Bearing retainer gasket
+8|DD|1|W|71-147|Bearing retainer gasket
 8A|72C|1|W|72-147|Bearing retainer gasket
-9|RED|1|W||Adapter
+9|ALL|1|W||Adapter|The part number is under the reduction unit.
 9A|RED|1|W||Adapter
 9B|RED|1|W||Adapter
-10|RED|6|W||Lock bolt, 7/16-14 x 7/8
+10|ALL|6|W||Lock bolt, 7/16-14 x 7/8|The part number is under the reduction unit.
 11|72C|6|W||Lockwasher, 7/16
-11A|RED|6|W||Lockwasher, 7/16
-12|RED|2|W||Hex head bolt, 7/16-14 x 1 3/4
-13|RED|2|W||Lockwasher, 7/16
-14|RED|1|W||Adapter gasket
-15|RED|1|W||Bearing
-16|RED|1|W||Retaining ring
-17|ALL|1|W|10-17-559-001|Dipstick
+11A|ALL|6|W||Lockwasher, 7/16|The part number is under the reduction unit.
+12|ALL|2|W||Hex head bolt, 7/16-14 x 1 3/4|The part number is under the reduction unit.
+13|ALL|2|W||Lockwasher, 7/16|The part number is under the reduction unit.
+14|ALL|1|W||Adapter gasket|The part number is under the reduction unit.
+15|ALL|1|W||Bearing|The part number is under the reduction unit.
+16|ALL|1|W||Retaining ring|The part number is under the reduction unit.
+17|ALL|1|W|10-17-559-001|Dipstick|The parts list gives this one for direct-drive models. It does not say which one the reduction models take.
 17A|RED|1|W|10-13-559-001|Dipstick, for models -015 and -016
 18|ALL|1|W|10-04-034-002|Dipstick tube
 19|ALL|1|W|71-79B|Shift lever
@@ -965,8 +967,8 @@ Z|ALL|1|M|--|Stud` },
 82A|72C|1|W|72C-2A16|Drive gear assembly
 83|ALL|4|W|4806B|Sealing ring, output shaft
 84|ALL|2|W|A4867DD|Bushing (kit)
-85|ALL|1|W|10-17-659-012|Pinion carrier assembly, new style with sealing rings|The parts list prints 10-17-659-*** and sends you to the model chart, where these numbers are marked.
-85|ALL|1|W|71-1A2|Pinion carrier assembly, old style without sealing rings
+85|ALL|1|W|10-17-659-018|Pinion carrier assembly, new style with sealing rings|The parts list prints 10-17-659-*** and sends you to the model chart. These are the chart's numbers for the 1.91:1 models.
+85|ALL|1|W|71-1A2C|Pinion carrier assembly, old style without sealing rings
 85A|72C|1|W|10-18-659-***|Pinion carrier assembly
 86|RED|1|W|71-159|Thrustwasher, for a case with bushings
 86A|RED|1|W|10-17-193-001|Thrustwasher, for a case without bushings
@@ -982,9 +984,86 @@ Z|ALL|1|M|--|Stud` },
 95|ALL|1|W|A4740G|Breather
 96|ALL|1|W|0000444866|Pipe plug, 3/8-18, main line pressure tap
 97|ALL|1|W|0000444687|Pipe plug, 1/8-27, reverse clutch pressure tap
-98|ALL|1|W|10-17-065-006|Case assembly, new style without bushings|The parts list prints 10-17-565-*** and sends you to the model chart, where these numbers are marked.
-98|ALL|1|W|71C-1|Case assembly, old style with bushings
+98|ALL|1|W|10-17-565-002|Case assembly, new style without bushings|The parts list prints 10-17-565-*** and sends you to the model chart. These are the chart's numbers for the 1.91:1 models.
+98|ALL|1|W|71-A1K|Case assembly, old style with bushings
 98A|72C|1|W|10-18-565-***|Case` },
+
+{ id: 'gr', page: '57', manual: 1, title: '1.91:1 reduction unit, early production', fit: 'std', rows: `
+*unit|ALL|1|W||Reduction unit, 1.91:1, early production|The manual warns that these parts do not interchange with the current-production ones in Figure 12.
+1|ALL|1|W|4775L|Coupling nut
+2|72C|1|W|4547AY|Coupling
+2B|ALL|1|W|4547BA|Coupling
+3|ALL|6|W|0000179860|Hex head bolt, 7/16-14 x 1 1/4
+4|ALL|6|W|0000103322|Lockwasher, 7/16
+5|ALL|1|W|L4-7|Bearing retainer
+6|ALL|1|W|L4-147|Bearing retainer gasket
+7|ALL|1|W|71C-110|Oil seal
+8|ALL|1|W|4920A|Bearing
+9|ALL|1|W|L5-A2|Main shaft
+10|ALL|1|W|L5-1A|Reduction housing` },
+
+{ id: 'gs', page: '55–56', manual: 1, title: '1.91:1 reduction unit, shared parts', fit: 'std', rows: `
+1|ALL|2|W|0000179864|Hex head bolt, 7/16-14 x 1 3/4
+2|ALL|2|W|0000103322|Lockwasher, 7/16
+3|ALL|6|W|0000179840|Hex head bolt, 3/8-18 x 1 1/8|Printed as 3/8-18 in the manual. Check the thread before you order.
+4|ALL|6|W|0000103321|Lockwasher, 3/8
+5|CUR|1|W|10-00-149-034|Coupling nut
+6|CUR|1|W|10-00-031-001|Coupling
+7|ALL|1|W|4756D|Snap ring, main shaft in ring gear
+8|CUR|1|W|10-17-171-002|Main shaft
+8A|188|1|W|10-17-171-004|Main shaft
+9|ALL|1|W|L3-6|Ring gear
+9A|188|1|W|10-17-162-001|Ring gear
+10|CUR|1|W||Bearing assembly
+11|CUR|1|W|10-00-133-010|Bearing cone
+12|CUR|1|W|10-00-133-009|Bearing cup
+13|CUR|1|W|10-17-053-002|Solid spacer, .820-.821 long
+13A|CUR|1|W|10-17-053-003|Solid spacer, .829-.830 long
+13B|CUR|1|W|10-17-053-004|Solid spacer, .832-.833 long
+13C|CUR|1|W|10-17-053-005|Solid spacer, .835-.836 long
+13D|CUR|1|W|10-17-053-006|Solid spacer, .838-.839 long
+13E|CUR|1|W|10-17-053-007|Solid spacer, .841-.842 long
+13F|CUR|1|W|10-17-053-008|Solid spacer, .844-.845 long
+13G|CUR|1|W|10-17-053-009|Solid spacer, .847-.848 long
+13H|CUR|1|W|10-17-053-010|Solid spacer, .850-.851 long
+13I|CUR|1|W|10-17-053-011|Solid spacer, .853-.854 long
+13J|CUR|1|W|10-17-053-012|Solid spacer, .856-.857 long
+14|CUR|1|W|10-00-044-017|Oil seal
+15|CUR|1|W||Bearing assembly
+16|CUR|1|W|10-00-133-002|Bearing cone
+17|CUR|1|W|10-00-133-001|Bearing cup
+18|CUR|1|W|10-17-065-003|Reduction housing
+19|ALL|1|W|4734|Snap ring, sun gear
+20|ALL|1|W|L7-104|Sun gear
+20A|188|1|W|10-17-165-004|Sun gear
+21|ALL|6|W|4853B|Lock bolt, 5/16-18 x 3/4
+22|188|6|W|0000114605|Lockwasher, 5/16
+23|ALL|3|W|10-00-014-002|Lock plate
+24|ALL|1|W|L9-A150|Pinion carrier assembly
+24A|188|1|W|10-17-659-021|Pinion carrier assembly
+25|ALL|1|W|4827|Retaining ring, over the shaft pins
+26|ALL|6|W|4717L|Pinion shaft pin
+27|ALL|6|W|L5-39|Pinion shaft
+28|ALL|12|W|L3-43|Pinion thrustwasher
+29|ALL|288|W|4741A|Roller bearing
+29A|188|288|W|10-00-131-011|Roller bearing
+30|ALL|6|W|L3-41|Pinion bearing spacer
+30A|188|18|W|10-00-053-024|Pinion bearing spacer
+31|ALL|6|W|L4-5|Pinion gear
+31A|188|6|W|10-17-163-002|Pinion gear
+32|ALL|1|W|L9-150|Planetary cage
+32A|188|1|W|10-17-159-011|Planetary cage
+33|ALL|1|W|10-17-045-001|Pinion carrier gasket
+34|ALL|1|W|L9-99|Lube oil strainer
+35|ALL|1|W|10-00-141-149|O-ring, adapter hub
+36|ALL|1|W|L4-146|Rear adapter gasket
+37|ALL|6|W|10-00-183-073|Lock bolt, 7/16-14 x 7/8
+38|ALL|6|W|0000103322|Lockwasher, 7/16
+39|ALL|1|W|L9-8A|Reduction unit adapter|For use with the 1.91:1 noise reduction parts: lock plates, pinion carrier gasket and O-ring.
+39A|188|1|W|10-17-172-001|Reduction unit adapter|For the 1.88:1 unit, or a 1.91:1 without the noise reduction parts.
+40|ALL|1|W|4816|Snap ring, output shaft bearing
+41|ALL|1|W|B308AGS|Bearing, output shaft
+42|ALL|1|W|L4-145|Front adapter gasket` },
 
 { id: 'gbkit', page: '32–34', manual: 1, title: 'Velvet Drive 71C service kits', fit: 'std', rows: `
 *kit-forward|ALL|1|W|A4867AE|Forward clutch pack kit
@@ -1258,8 +1337,23 @@ Z|ALL|1|M|--|Stud` },
 
 // What a part does, plus torque and service notes from pages 9, 26-30 of the manual.  t = tightening torque in ft-lb.
 const INFO = {
-  'gb:*assembly': { d: 'A planetary gear set with two oil-pressure clutches, one ahead and one astern. The input and output shafts are in line. Both gears run at 1 to 1, so the coupling turns at engine speed. Rated to 182 hp at 3200 rpm on a diesel. The manual gives a dry weight of 95 lb.' },
+  'gb:*assembly': { d: 'A planetary gear set with two oil-pressure clutches, one ahead and one astern, and a 1.91 to 1 reduction unit on the back. The gearbox itself runs at 1 to 1 both ways. The reduction unit slows the coupling and reverses it. Rated to 182 hp at 3200 rpm on a diesel. The manual gives a dry weight of 145 lb with a reduction unit.' },
   'gb:1': { t: '160 to 260' },
+  'gr:*unit': { d: 'Turns the propeller coupling once for every 1.91 turns of the gearbox, in the opposite direction. The manual shows it in exploded views only, so its sizes are estimates.' },
+  'gr:1': { d: 'The manual says to fit a new nut at assembly.', t: '160 to 260' },
+  'gr:2B': { d: 'Bolts to the propeller shaft coupling. The bolt circle is an estimate. The manual does not give it.' },
+  'gr:5': { d: 'Holds the bearing and the oil seal. Only the early units have it.' },
+  'gr:8': { d: 'Carries the main shaft. The early unit has this one bearing where later ones have two tapered bearings and a spacer.' },
+  'gr:9': { d: 'The toothed disk locks into the ring gear, and the coupling slides on the other end.' },
+  'gr:10': { d: 'Bolts to the adapter with six bolts, and to the gearbox case with two more at the foot.' },
+  'gs:1': { t: '42 to 50' }, 'gs:3': { d: 'These go in from the engine side, through the adapter and into the housing.', t: '27 to 37' }, 'gs:37': { t: '42 to 50' },
+  'gs:9': { d: 'Turned by the six pinions. It carries the main shaft and coupling round with it. 63 teeth are drawn. The manual does not give tooth counts.' },
+  'gs:20': { d: 'Slides on the splines of the gearbox output shaft. 33 teeth are drawn, because 63 / 33 gives 1.91. The manual does not give tooth counts.' },
+  'gs:21': { d: 'The lock plate tabs are bent against the flats of these bolts.', t: '5' },
+  'gs:24': { d: 'Bolted to the adapter, so it never turns. That is why the coupling turns against the gearbox shaft. The manual says not to take it apart unless it is damaged.' },
+  'gs:31': { d: 'Six of them, each on two rows of rollers. They pass the drive from the sun gear to the ring gear. They are drawn with straight teeth, but the real ones are cut at an angle.' },
+  'gs:34': { d: 'Strains the oil that comes through the adapter from the gearbox.' },
+  'gs:41': { d: 'Part of the gearbox, but listed with the reduction unit.' },
   'gb:17': { d: 'Check the oil with the box warm and in neutral, right after stopping the engine. The manual warns never to pull the dipstick with the engine running, because hot oil can burn you.' },
   'gb:18': { t: '10 to 40' },
   'gb:19': { d: 'Toward the engine is ahead, upright is neutral, away from the engine is astern. The manual warns to check that ahead at the helm is also ahead at this lever.' },
@@ -1282,12 +1376,11 @@ const INFO = {
   'gb:58A': { d: 'Three lengths are listed, to suit the number of reverse plates. The .875 in pins are drawn.' },
   'gb:58B': { d: 'Three lengths are listed, to suit the number of reverse plates. These are the ones drawn.' },
   'gb:69': { d: 'A dished spring that pushes the forward piston back when the oil pressure is let off.' },
-  'gb:7': { d: 'Two bearings are listed for this gearbox, B111AG and B308AGS. The drawn one is the size of a B111.' },
   'gb:73': { d: 'These turn with the input shaft. When squeezed against the steel plates they lock it to the ring gear, and the whole gear set turns as one.' },
   'gb:75': { d: 'Comes in different thicknesses, to set the clearance in the forward clutch.' },
   'gb:75A': { d: 'Comes in different thicknesses, to set the clearance in the forward clutch.' },
   'gb:76': { d: 'Turns with the engine ahead. Held still astern. The tooth counts are worked out from the 1 to 1 ratio, and are not given in the manual.' },
-  'gb:7A': { d: 'Two bearings are listed for this gearbox, B111AG and B308AGS. The drawn one is the size of a B111.' },
+  'gb:7A': { d: 'Two bearings are listed for this gearbox, B111AG and B308AGS. The reduction unit list gives B308AGS, so that one is drawn.' },
   'gb:82': { d: 'Splined into the drive damper. The gear cut on it is the sun gear of the planetary set.' },
   'gb:85': { d: 'Carries three pairs of planet pinions and is one piece with the output shaft. Using pinions in pairs is what makes the shaft turn backward when the ring gear is held.' },
   'gb:89': { t: '25 to 35' },
@@ -1372,8 +1465,8 @@ const INFO = {
 };
 // Kits, complete assemblies and paper items have no single shape. These point at what they are made of.
 const COVERS = {
-  'gb:*assembly': 'gb', 'gb:25': ['gb:26', 'gb:27'], 'gb:33': ['gb:34', 'gb:35', 'gb:36', 'gb:37', 'gb:38', 'gb:39'], 'gb:45': ['gb:47', 'gb:48'], 'gbkit:*kit-forward': ['gb:71', 'gb:72', 'gb:73', 'gb:74'],
-  'gbkit:*kit-seals': ['gb:6', 'gb:38', 'gb:42', 'gb:43', 'gb:52', 'gb:53', 'gb:66', 'gb:67', 'gb:78', 'gb:83', 'gb:8', 'gb:32', 'gb:49'], 'gbkit:*kit-gaskets': ['gb:8', 'gb:32', 'gb:49'], 'gbkit:*kit-switch': ['gb:26', 'gb:27', 'gb:28', 'gb:29', 'gb:30', 'gb:31', 'gb:32'], 'gbkit:*kit-snap': ['gb:34', 'gb:60', 'gb:61', 'gb:62', 'gb:70', 'gb:75', 'gb:79'],
+  'gb:*assembly': 'gb', 'gr:*unit': 'gr', 'gs:24': ['gs:25', 'gs:26', 'gs:27', 'gs:28', 'gs:29', 'gs:30', 'gs:31', 'gs:32'], 'gb:25': ['gb:26', 'gb:27'], 'gb:33': ['gb:34', 'gb:35', 'gb:36', 'gb:37', 'gb:38', 'gb:39'], 'gb:45': ['gb:47', 'gb:48'], 'gbkit:*kit-forward': ['gb:71', 'gb:72', 'gb:73', 'gb:74'],
+  'gbkit:*kit-seals': ['gb:6', 'gb:38', 'gb:42', 'gb:43', 'gb:52', 'gb:53', 'gb:66', 'gb:67', 'gb:78', 'gb:83', 'gb:32', 'gb:49', 'gs:36', 'gs:42', 'gr:6'], 'gbkit:*kit-gaskets': ['gb:32', 'gb:49', 'gs:36', 'gs:42', 'gr:6'], 'gbkit:*kit-switch': ['gb:26', 'gb:27', 'gb:28', 'gb:29', 'gb:30', 'gb:31', 'gb:32'], 'gbkit:*kit-snap': ['gb:34', 'gb:60', 'gb:61', 'gb:62', 'gb:70', 'gb:75', 'gb:79'],
   'block:3': ['block:4', 'block:8', 'block:11', 'head:28', 'head:32', 'sump:156', 'head:24'],
   'fly:90': null, 'fly:90A': null, 'fly:90B': null, 'fly:90C': null,
   'damper:188': ['damper:189', 'damper:191', 'damper:192', 'damper:193', 'damper:194'],
@@ -1392,13 +1485,14 @@ const COVERS = {
 };
 // Why something in the list has no shape of its own
 const WHY = {
+  'gb:7': 'The other bearing listed for this place. The reduction unit list gives B308AGS, so that one is drawn.',
   'gb:88': 'Shipping plugs. They come out when the cooler hoses go on.', 'gb:93': 'The manual shows it inside the case, but not clearly enough to draw.', 'gb:94': 'The manual shows it inside the case, but not clearly enough to draw.',
   'fly:90': 'Only fitted with the special 200 lb flywheel, so it is not on this engine.', 'fly:90A': 'Only fitted with the special 200 lb flywheel.', 'fly:90B': 'Only fitted with the special 200 lb flywheel.', 'fly:90C': 'Only fitted with the special 200 lb flywheel.',
   'relay:*instructions': 'Printed instructions.', 'ctrl:*instructions': 'Printed instructions.', 'heater:*instructions': 'Printed instructions.', 'hose:*paint': 'Touch-up paint for the outside of the engine.',
 };
 const PDF_FILE = '577970590-FordLehman120OperatorsManual-Parts.pdf';
 const GEAR_PDF_FILE = '71C-10-17_72C-10-18-Velvet-DriveManual.pdf';
-const gearPage = p => { if (p.plate.id === 'gbkit') return { '*kit-forward-72': 32, '*kit-snap': 34 }[p.key] || 33; const n = parseInt(p.key, 10) || 0; return n < 39 ? 30 : n < 76 ? 31 : 32; }; // Printed page; the PDF runs 8 ahead
+const gearPage = p => { if (p.plate.id === 'gr') return 57; if (p.plate.id === 'gs') return parseInt(p.key, 10) < 27 ? 55 : 56; if (p.plate.id === 'gbkit') return { '*kit-forward-72': 32, '*kit-snap': 34 }[p.key] || 33; const n = parseInt(p.key, 10) || 0; return n < 39 ? 30 : n < 76 ? 31 : 32; }; // Printed page; the PDF runs 8 ahead
 const pdfPage = p => (p[0] === 'A' ? 30 : p[0] === 'B' ? 66 : 0) + parseInt(p.replace(/^\D/, ''), 10);
 
 const PARTS = {};               // 'plate:key' -> {id, plate, key, rows[], fits, name}

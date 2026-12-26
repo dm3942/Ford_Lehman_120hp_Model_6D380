@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lehman 120 parts explorer</title>
-<meta name="claude:search" content="Interactive 3D explorer of the Ford Lehman 120 six-cylinder marine diesel. Click a part for its manual name, key, part numbers, torque and page, or search the whole parts list. Take sections off, cut the engine open, pull it apart, and run it in slow motion with combustion, fuel, air and exhaust. Shift the Velvet Drive 71C gearbox between ahead, neutral and astern. Red engine on a plain ground, like an exploded parts diagram.">
+<meta name="claude:search" content="Interactive 3D explorer of the Ford Lehman 120 six-cylinder marine diesel. Click a part for its manual name, key, part numbers, torque and page, or search the whole parts list. Take sections off, cut the engine open, pull it apart, and run it in slow motion with combustion, fuel, air and exhaust. Shift the Velvet Drive 71C gearbox between ahead, neutral and astern, with its 1.91:1 reduction unit. Right-click a part to hide it or see through it. Red engine on a plain ground, like an exploded parts diagram.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#171514);--ink:light-dark(#1b1716,#f2ece8);--soft:light-dark(#625a57,#b3a9a4);--line:light-dark(#ddd6d3,#3a3431);--field:light-dark(#f3efed,#24201e);--red:light-dark(#b81c1a,#ff6a5e);--solid:#b81c1a;--stage1:light-dark(#e9e5e2,#2b2725);--stage2:light-dark(#c9c2be,#100e0d)}
@@ -26,6 +26,14 @@ main{display:grid;grid-template-rows:minmax(0,1fr) auto;height:100%}
 h1{font-size:clamp(26px,3.4vw,40px)}
 header p{margin:4px 0 0;font-size:15px;color:var(--soft)}
 #tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:3px 9px;border-radius:4px;font-size:14px;max-width:260px;display:none;z-index:3}
+#menu{position:fixed;z-index:9;width:max-content;max-width:min(300px,calc(100vw - 12px));max-height:calc(100vh - 12px);overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px;box-shadow:0 8px 28px rgb(0 0 0/.28);font-size:15px}
+#menu[hidden],#all-back[hidden]{display:none}
+#menu b,#menu span{display:block;padding:4px 10px}#menu span{color:var(--soft);font-size:14px}
+#menu button{display:block;width:100%;text-align:left;background:none;border:0;border-radius:5px;min-height:38px;padding:6px 10px}
+#menu button:hover,#menu button:focus{background:var(--field)}
+#menu hr{border:0;border-top:1px solid var(--line);margin:5px 4px}
+#all-back{position:absolute;left:18px;top:112px;min-height:36px;font-size:14px;padding:2px 10px;background:var(--bg);z-index:2}
+#stage canvas{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 #wait{position:absolute;inset:auto 0 45%;text-align:center;font-weight:600}
 #views{position:absolute;right:12px;top:12px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:46%}
 #views button{min-height:36px;font-size:14px;padding:2px 10px;background:var(--bg)}
@@ -71,7 +79,7 @@ body{overflow:auto;display:block;height:auto}html{height:auto}
 main{height:auto;grid-template-rows:62vh auto}
 aside{height:auto;border-left:0;border-top:1px solid var(--line);display:block}
 .pane{max-height:none}#card{max-height:none;padding-top:4px}
-#views{max-width:52%}#stage header{max-width:46%}header p{display:none}
+#views{max-width:52%}#stage header{max-width:46%}header p{display:none}#all-back{top:76px}
 #strokes div{padding:2px 1px;font-size:13px}#strokes span{display:none}
 input[type=range]{width:min(150px,38vw)}
 }
@@ -80,10 +88,11 @@ input[type=range]{width:min(150px,38vw)}
 <body>
 <main>
 <section id="stage" aria-label="3D engine">
-<header><h1>Ford Lehman 120</h1><p>Six-cylinder marine diesel with a Velvet Drive 71C gearbox. Click any part to identify it.</p></header>
+<header><h1>Ford Lehman 120</h1><p>Six-cylinder marine diesel with a Velvet Drive 71C gearbox and 1.91:1 reduction. Click a part to identify it. Right-click to hide it or see through it.</p></header>
+<button id="all-back" hidden>Show everything again</button>
 <div id="views" role="group" aria-label="View"><button data-v="port">Port</button><button data-v="starboard">Starboard</button><button data-v="front">Front</button><button data-v="back">Back</button><button data-v="top">Top</button></div>
 <div id="strokes" aria-hidden="true"></div>
-<div id="tip"></div><div id="wait">Loading the engine</div>
+<div id="tip"></div><div id="menu" role="menu" aria-label="Part" hidden></div><div id="wait">Loading the engine</div>
 </section>
 <div id="bar">
 <div><button id="go" aria-pressed="false">Start</button><label>Throttle <input id="rpm" type="range" min="600" max="2500" step="50" value="1200"><output id="rpmo">1200 rpm</output></label>
